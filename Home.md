@@ -1,12 +1,13 @@
+```
 Welcome to the common_order wiki!
 
 wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.3.0.tar.gz
 
 tar -zxvf elasticsearch-6.3.0.tar.gz -C /usr/local/
 
-# 创建testuser账户
+ 创建testuser账户
 adduser testuser
-# 修改密码
+ 修改密码
 passwd testuser
 
 然后，给testuser用户elasticsearch目录的授权。
